@@ -1,0 +1,4 @@
+#!/bin/sh
+
+echo "Welome to ash aliased !!"
+[ -f /etc/profile ] && . /etc/profile || echo "Unable to find file: /etc/profile"
